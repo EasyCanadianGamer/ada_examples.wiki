@@ -1,1 +1,3 @@
-Welcome to the ada_examples wiki!
+Welcome to an Introduction to Ada!
+
+Ada is a programming language 
