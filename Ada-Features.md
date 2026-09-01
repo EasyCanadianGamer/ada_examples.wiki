@@ -113,7 +113,7 @@ end case;
 **Loops** — Ada has one core `loop` construct, adapted with keywords:
 
 ```ada
--- Counting loop
+-- For loop
 for I in 1 .. 10 loop
    Put_Line (Integer'Image (I));
 end loop;
