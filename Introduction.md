@@ -1,1 +1,0 @@
-# Introduction to Ada and its features
