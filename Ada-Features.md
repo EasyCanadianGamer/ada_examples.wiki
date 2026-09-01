@@ -2,7 +2,7 @@
 
 ## Programming Model
 
-Ada supports multiple paradigms, but the two you'll use constantly are:
+Ada supports multiple paradigms, but the three you'll use constantly are:
 
 - **Imperative** — you write step-by-step instructions that change program
   state (assignments, loops, conditionals).
