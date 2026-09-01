@@ -12,7 +12,7 @@ Ada supports multiple paradigms, but the three you'll use constantly are:
   itself, not an external library (we'll touch on this briefly here; Task B
   will go deeper).
 
-Ada is also **strongly, statically typed** — every object has a fixed type
+Ada is also **strongly, statically typed**, every object has a fixed type
 determined at compile time, and the compiler will stop you from mixing
 incompatible types even when other languages would happily (and silently)
 convert between them.
