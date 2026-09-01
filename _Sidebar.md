@@ -1,5 +1,4 @@
-### Group 1 — Ada
-
+# Ada Wiki Page
 - [Home](Home)
 - [Introduction](Introduction)
 - [Installation & Setup](Installation-and-Setup)
