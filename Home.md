@@ -17,5 +17,5 @@ Ada is a high-level, imperative, object-oriented language known for its strong t
 
 All of our demo programs are open-source and available on GitHub: [github.com/EasyCanadianGamer/ada_examples](https://github.com/EasyCanadianGamer/ada_examples)
 
-## Presentation Materials
+
 
